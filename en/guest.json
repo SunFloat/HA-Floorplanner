@@ -1,0 +1,37 @@
+{
+ "id": "guest",
+ "lang": "en",
+ "steps": [
+  {
+   "t": 4.45,
+   "de": "In den Einstellungen: „Benutzer & Tablets“, ganz unten „Gäste-Zugang“.",
+   "en": "In the settings: “Users & tablets”, at the very bottom “Guest access”."
+  },
+  {
+   "t": 14.31,
+   "de": "Das Zimmer der Gäste …",
+   "en": "The guests' room …"
+  },
+  {
+   "t": 18.53,
+   "de": "… und bis wann sie bleiben. Danach ist der Zugang von selbst zu.",
+   "en": "… and until when they stay. Afterwards the access closes by itself."
+  },
+  {
+   "t": 23.03,
+   "de": "Den QR-Code ausdrucken und ins Gästezimmer legen. Mit dem Handy scannen, als „gast“ anmelden – fertig.",
+   "en": "Print the QR code and put it in the guest room. Scan it with the phone, log in as “gast” – done."
+  },
+  {
+   "t": 27.59,
+   "de": "Wie man den Benutzer „gast“ in Home Assistant anlegt, steht hier.",
+   "en": "How to make the user “gast” in Home Assistant is explained here."
+  }
+ ],
+ "duration": 33.51,
+ "version": "5.43.1",
+ "date": "2026-12-17",
+ "slow": 2.0,
+ "panel": null,
+ "ui": "classic"
+}
