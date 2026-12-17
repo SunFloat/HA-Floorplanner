@@ -574,7 +574,7 @@ export default {
   'hint.erase': 'Kliknij obiekt, aby go usunąć.',
   'hint.live': 'Dotknij urządzenia, aby nim sterować. Przeciągnij, aby obrócić widok.',
   'keys.rotate': 'Przeciągnięcie lewym przyciskiem: obrót',
-  'keys.pan': 'Przeciągnięcie prawym przyciskiem: przesunięcie',
+  'keys.pan': 'Prawy przycisk lub spacja + przeciągnięcie: przesunięcie',
   'keys.zoom': 'Kółko myszy: powiększenie',
   'keys.qe': 'Q/E: obróć zaznaczenie',
   'keys.del': 'Del: usuń zaznaczenie',
@@ -2676,4 +2676,5 @@ export default {
   'roof.mainNoDelete': 'Dach główny należy do piętra „Dach”: znika tylko razem z piętrem (Zarządzaj piętrami → Usuń piętro). Del usuwa inne dachy i daszki.',
   'room.loftCeiling': '🧱 Pomieszczenie na piętrze dachu jest też stropem nad piętrem poniżej (np. strych nad poddaszem): jest przycinane tam, gdzie styka się z połaciami. Czego nie narysujesz, zostaje otwarte aż pod dach; właz: „Otwór w stropie”.',
   'set.symbols': 'Symbole', 'set.symbols.emoji': 'Emoji', 'set.symbols.icons': 'Ikony',
+  'kc.space': 'Spacja', 'kc.pan': 'Przytrzymaj i przeciągnij: przesuń widok (2D i 3D)',
 };

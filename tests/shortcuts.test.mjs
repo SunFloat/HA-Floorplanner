@@ -19,6 +19,7 @@ function command(combo, selected = true) {
 test('every key on the card does something (keyCommand), Enter and Esc are handled before it', () => {
   S.shortcutRows().forEach((g) => g.rows.forEach((r) => r.keys.forEach((combo) => {
     if (combo[0] === 'enter' || combo[0] === 'esc') return;                         // the key handler takes these itself (finishDraft / escape)
+    if (combo[0] === 'space') return;                                               // held, not pressed: spacepan.js (tests/spacepan.test.mjs)
     const floorKey = r.what === 'kc.floor';
     assert.ok(command(combo, !floorKey), `${combo.join('+')} (${r.what})`);
   })));
@@ -34,7 +35,7 @@ test('every tool key is on the card, with the tool\'s name', () => {
 
 test('every text of the card exists in German and English', () => {
   const src = fs.readFileSync(`${dir}/i18n.js`, 'utf8');
-  const keys = new Set(S.shortcutRows().flatMap((g) => [g.group, ...g.rows.map((r) => r.what)]).concat(['kc.ctrl', 'kc.shift', 'kc.del', 'kc.or', 'kc.title', 'kc.hint', 'kc.btn']));
+  const keys = new Set(S.shortcutRows().flatMap((g) => [g.group, ...g.rows.map((r) => r.what)]).concat(['kc.ctrl', 'kc.shift', 'kc.del', 'kc.space', 'kc.or', 'kc.title', 'kc.hint', 'kc.btn']));
   keys.forEach((k) => assert.equal(src.split(`'${k}':`).length - 1, 2, k));
 });
 

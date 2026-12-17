@@ -666,7 +666,7 @@ export default {
   'hint.erase': '点击一个对象将其删除。',
   'hint.live': '点按设备进行控制。拖动可旋转视图。',
   'keys.rotate': '按住左键拖动：旋转',
-  'keys.pan': '按住右键拖动：平移',
+  'keys.pan': '按住右键或空格键拖动：平移',
   'keys.zoom': '鼠标滚轮：缩放',
   'keys.qe': 'Q/E：旋转所选',
   'keys.del': 'Del：删除所选',
@@ -4153,4 +4153,5 @@ export default {
   'roof.partDelete': '删除此屋顶', 'roof.mainNoDelete': '主屋顶属于“屋顶”楼层：只能随楼层一起删除（管理楼层 → 删除楼层）。Del 键可删除其他屋顶和雨棚。',
   'room.loftCeiling': '🧱 屋顶层上的房间同时也是下面一层的天花板（例如阁楼层上方的储藏阁楼）：在与坡屋面相交处被裁掉。没有画出的部分一直开放到屋顶下；检修口：“楼板开洞”。',
   'set.symbols': '符号', 'set.symbols.emoji': '表情符号', 'set.symbols.icons': '图标',
+  'kc.space': '空格键', 'kc.pan': '按住并拖动：平移视图（2D 和 3D）',
 };

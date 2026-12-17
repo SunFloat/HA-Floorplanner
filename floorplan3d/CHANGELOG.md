@@ -2,6 +2,10 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+### Added
+- **Space + drag moves the view**, in the 2D plan and in 3D, in edit mode and in the live view, as in drawing programs: hold Space and drag with the left button. It works with every tool active and on walls and devices too; nothing is selected, dragged or drawn then, and a wall or room begun before goes on afterwards. Until now moving the view needed the right or the middle mouse button, hard to drag on a trackpad. The cursor is a hand meanwhile. Space keeps its meaning everywhere else (text fields, dialogs, a button reached with Tab, play / pause in the time travel). New module `static/spacepan.js`; the keys card („?“), the list under „Controls“ and DOCS.md name it.
+
 ## [5.43.1] - 2026-12-12
 ### Fixed
 - **▲ „＋ Außentreppe an die Haustür“ found no door when the plateau was drawn on the middle of the walls** (#856, found while checking 249.4): a plateau drawn by hand under a house snaps its corners to the middle of the walls, so the front door lies right on its edge. Only doors whose middle lay inside the plateau counted, and the steps had to start further out than that middle: „No door to the outside on this plateau found“, no steps. Now a door counts when the plateau reaches up to its wall (half the wall and 2 cm), and the steps stand in front of the wall, at least at its outside, never in it; a plateau a little over the walls, as „▲ Plateau unter das Haus“ lays it, gets them at its edge as before. A terrace that starts at the outside of the wall gets its steps at its far edge in front of the door, and such a door gets no second steps from „⛰ Gelände“ (`levels.js`).

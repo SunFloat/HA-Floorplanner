@@ -161,6 +161,7 @@ import { initFloorBuild, OUTDOOR } from './floorbuild.js';
 import { initEditItems } from './edititems.js';
 import { initUndoToast } from './undotoast.js';
 import { initShortcuts } from './shortcuts.js';
+import { initSpacePan } from './spacepan.js';
 import { initClipboard } from './clipboard.js';
 import { initEnergySetup } from './energysetup.js';
 import { initNotifyUi } from './notifyui.js';
@@ -1494,7 +1495,7 @@ const measureTool = initMeasureTool({ ...lockCtx,
 });
 /* ================= Pointer events: select, drag, draw, place, double click; the code lives in draw3d.js ================= */
 draw3d = initDraw3d({ ...lockCtx,
-  canvas, controls, temp, t, setStatus: (x) => setStatus(x), fmtLen: (m) => fmtLen(m), clearGroup: (g) => clearGroup(g), elev: () => elev(),
+  canvas, controls, panning: () => spacePan.held(), temp, t, setStatus: (x) => setStatus(x), fmtLen: (m) => fmtLen(m), clearGroup: (g) => clearGroup(g), elev: () => elev(),
   tool: () => tool, openingType: () => openingType, isLive: () => isLive(), houseMode: () => houseMode, lockedSel: () => lockedSel,
   selection: () => selection, setSelection: (s) => { selection = s; }, refreshSelection: () => refreshSelection(), floor: () => floor(), settings: () => settings,
   uid: () => uid(), findOpening: (id) => findOpening(id), findWall: (id) => findWall(id), pick: (e) => pick(e), pickHit: (e) => pickHit(e),
@@ -2112,7 +2113,7 @@ function localizeDefaults() { localizeDefaultsOf(layout, t('floor.default')); }
 function normalizeLayout() { layout = normalizeLayoutOf(layout, t('floor.default'), uid); }
 
 plan = createPlan({
-  stage: $('#stage'),
+  stage: $('#stage'), panning: () => spacePan.held(),
   floor: () => floor(), layout: () => layout, getFloorIdx: () => floorIdx, settings: () => settings,
   shownFloor: () => shownFloor(), shownLayout: () => shownLayout(),   // what is drawn and picked: one building of several (#409)
   getTool: () => tool, getOpeningType: () => openingType, isLive: () => isLive(), isLocked: () => lockedSel,
@@ -2141,6 +2142,8 @@ plan = createPlan({
   terrainMode: () => tool === 'plot' && plotUi.mode() === 'terrain', terrainSvg: (o) => plotUi.terrain.svg(o), terrainHit: (x, z, tol) => plotUi.terrain.hit(x, z, tol),   // ⛰ spot heights (#629, terrainui.js)
   terrainMove: (id, x, z) => plotUi.terrain.move(id, x, z), terrainPick: (id) => plotUi.terrain.pick(id), terrainClick: (x, z) => plotUi.terrain.click(x, z),
 });
+/* ---- Space + drag moves the view, in 2D and 3D; the code lives in spacepan.js ---- */
+const spacePan = initSpacePan({ views: [$('#plan2d'), canvas], controls, MOUSE: THREE.MOUSE, busy: () => timeline.active() });
 
 var planLoaded = false;                                   // the plan came from the add-on: only then an empty house is really empty (the welcome card)
 var booted = false;                                       // init() is through: layout, models and first scene are there (test hook ready())

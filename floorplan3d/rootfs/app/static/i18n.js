@@ -56,7 +56,7 @@ const DICT = {
     'hint.opening': 'Fahre über eine Wand und klicke, um eine Tür oder ein Fenster zu setzen.',
     'hint.erase': 'Klicke ein Objekt, um es zu löschen.',
     'hint.live': 'Tippe ein Gerät an, um es zu bedienen. Ziehen dreht die Ansicht.',
-    'keys.rotate': 'Linke Maustaste ziehen: drehen', 'keys.pan': 'Rechte Maustaste ziehen: verschieben',
+    'keys.rotate': 'Linke Maustaste ziehen: drehen', 'keys.pan': 'Rechte Maustaste oder Leertaste + ziehen: verschieben',
     'keys.zoom': 'Mausrad: zoomen', 'keys.qe': 'Q/E: Auswahl drehen', 'keys.del': 'Entf: Auswahl löschen', 'keys.multi': 'Shift / Strg + Klick: mehrere auswählen, im 2D-Plan + Ziehen: Rahmen',
     'keys.esc': 'Esc: Zeichnen abbrechen', 'keys.undo': 'Strg+Z: Rückgängig',
     'energy.setup': '🧭 Einrichten', 'energy.ha.load': '⤵ Aus dem Energie-Dashboard übernehmen',
@@ -1641,6 +1641,7 @@ const DICT = {
     'roof.mainNoDelete': 'Das Hauptdach gehört zur Etage „Dach“: Es geht nur mit der Etage weg (Etage verwalten → Etage löschen). Weitere Dächer und Vordächer löscht Entf.',
     'room.loftCeiling': '🧱 Ein Raum auf der Dach-Etage ist auch die Decke über dem Geschoss darunter (z. B. ein Speicher über dem Dachgeschoss): sie wird an den Dachschrägen abgeschnitten. Was du nicht zeichnest, bleibt offen bis unters Dach; eine Luke: „Bodenöffnung“.',
     'set.symbols': 'Symbole', 'set.symbols.emoji': 'Emojis', 'set.symbols.icons': 'Icons',
+    'kc.space': 'Leertaste', 'kc.pan': 'Halten und ziehen: die Ansicht verschieben (2D und 3D)',
   },
   en: {
     'prop.barCeiling': 'From the ceiling', 'prop.barCeilingHint': 'Hangs from the ceiling over the counter (made for a 2.6 m high room) and follows its shape, straight or round the corner. Its light can get a light of its own below under “Link the LEDs one by one” as “Ceiling part”.', 'var.none': 'Nothing', 'var.rack': 'Glass rack with hanging glasses', 'var.canopy': 'Ceiling panel with LED', 'var.pendants': 'Pendant lamps', 'led.ceiling': 'Ceiling part',
@@ -1695,7 +1696,7 @@ const DICT = {
     'hint.opening': 'Hover a wall and click to place a door or window.',
     'hint.erase': 'Click an object to delete it.',
     'hint.live': 'Tap a device to control it. Drag to rotate the view.',
-    'keys.rotate': 'Left mouse drag: rotate', 'keys.pan': 'Right mouse drag: pan',
+    'keys.rotate': 'Left mouse drag: rotate', 'keys.pan': 'Right mouse button or Space + drag: pan',
     'keys.zoom': 'Mouse wheel: zoom', 'keys.qe': 'Q/E: rotate selection', 'keys.del': 'Del: delete selection', 'keys.multi': 'Shift / Ctrl + click: select several, in the 2D plan + drag: a frame',
     'keys.esc': 'Esc: cancel drawing', 'keys.undo': 'Ctrl+Z: undo',
     'energy.setup': '🧭 Setup', 'energy.ha.load': '⤵ Take over from the energy dashboard',
@@ -3223,6 +3224,7 @@ const DICT = {
     'roof.mainNoDelete': 'The main roof belongs to the floor “Roof”: it only goes with the floor (Manage floor → Delete floor). Del deletes further roofs and canopies.',
     'room.loftCeiling': '🧱 A room on the roof floor is also the ceiling over the storey below (e.g. a loft over the attic storey): it is cut where it meets the slopes. What you do not draw stays open up to the roof; a hatch: “Floor opening”.',
     'set.symbols': 'Symbols', 'set.symbols.emoji': 'Emojis', 'set.symbols.icons': 'Icons',
+    'kc.space': 'Space', 'kc.pan': 'Hold and drag: move the view (2D and 3D)',
   },
 };
 

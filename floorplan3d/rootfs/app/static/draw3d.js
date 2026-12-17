@@ -20,7 +20,7 @@ export function openingSpot(wall, point, defWidth, ignoreId = null, span = null)
   return { wall, pos, width, valid: !openingOverlaps(wall, pos, width, ignoreId, span) };   // span: its heights, above / below another one is fine (#694)
 }
 
-/** ctx: canvas, controls, temp (the group for the drawing preview), t, setStatus(txt), fmtLen(m), clearGroup(g), elev(), tool(), openingType(),
+/** ctx: canvas, controls, panning() (Space held, spacepan.js), temp (the group for the drawing preview), t, setStatus(txt), fmtLen(m), clearGroup(g), elev(), tool(), openingType(),
  *  isLive(), houseMode(), lockedSel(), selection(), setSelection(s), refreshSelection(), floor(), settings(), uid(), findOpening(id),
  *  findWall(id), pick(e), pickHit(e), groundPoint(e), snap(p, fine), snapshot(), changed(rebuild), build(), moveDeviceTo(d, x, z),
  *  multi ({ toggle(h), clear() }), liveTap(e), cableClick(id), deleteItem(sel), newDevice(x, z), holdPlaced(), editNano(d), switchDevice(d),
@@ -91,6 +91,7 @@ export function initDraw3d(ctx) {
 
   canvas.addEventListener('pointerdown', (e) => {
     if (e.button !== 0) return;
+    if (ctx.panning()) { down = null; return; }       // Space held: the drag moves the view (spacepan.js)
     down = { x: e.clientX, y: e.clientY, hit: null, drag: false, dev: null, op: null };
     if (ctx.isLive() || ctx.tool() !== 'select' || ctx.houseMode()) return;
     const sel = ctx.selection();
@@ -244,7 +245,7 @@ export function initDraw3d(ctx) {
   canvas.addEventListener('pointerleave', () => { if (ctx.tool() === 'opening') { preview = null; ctx.clearGroup(ctx.temp); } });
 
   canvas.addEventListener('dblclick', (e) => {
-    if (ctx.isLive()) return;
+    if (ctx.isLive() || ctx.panning()) return;
     const tool = ctx.tool();
     if (tool === 'wall') { endDrawing(); return; }
     if (tool === 'room') { finishRoom(); return; }

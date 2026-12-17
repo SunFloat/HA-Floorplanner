@@ -574,7 +574,7 @@ export default {
   'hint.erase': 'Klik op een object om het te verwijderen.',
   'hint.live': 'Tik op een apparaat om het te bedienen. Sleep om de weergave te draaien.',
   'keys.rotate': 'Linkermuisknop slepen: draaien',
-  'keys.pan': 'Rechtermuisknop slepen: verschuiven',
+  'keys.pan': 'Rechtermuisknop of spatiebalk + slepen: verschuiven',
   'keys.zoom': 'Muiswiel: zoomen',
   'keys.qe': 'Q/E: selectie draaien',
   'keys.del': 'Del: selectie verwijderen',
@@ -2692,4 +2692,5 @@ export default {
   'roof.mainNoDelete': 'Het hoofddak hoort bij de verdieping „Dak”: het verdwijnt alleen met de verdieping (Verdieping beheren → Verdieping verwijderen). Del verwijdert andere daken en luifels.',
   'room.loftCeiling': '🧱 Een ruimte op de dakverdieping is ook het plafond van de verdieping eronder (bijv. een vliering boven de zolderverdieping): ze wordt afgesneden waar ze de dakschuinte raakt. Wat je niet tekent blijft open tot onder het dak; een luik: „Vloeropening”.',
   'set.symbols': 'Symbolen', 'set.symbols.emoji': 'Emoji\'s', 'set.symbols.icons': 'Pictogrammen',
+  'kc.space': 'Spatiebalk', 'kc.pan': 'Vasthouden en slepen: het beeld verschuiven (2D en 3D)',
 };

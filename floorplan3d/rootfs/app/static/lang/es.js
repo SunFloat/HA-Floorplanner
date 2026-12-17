@@ -574,7 +574,7 @@ export default {
   'hint.erase': 'Haz clic en un objeto para eliminarlo.',
   'hint.live': 'Toca un dispositivo para controlarlo. Arrastra para girar la vista.',
   'keys.rotate': 'Arrastrar con clic izquierdo: girar',
-  'keys.pan': 'Arrastrar con clic derecho: desplazar',
+  'keys.pan': 'Clic derecho o Espacio + arrastrar: desplazar',
   'keys.zoom': 'Rueda del ratón: zoom',
   'keys.qe': 'Q/E: girar selección',
   'keys.del': 'Del: eliminar selección',
@@ -2736,4 +2736,5 @@ export default {
   'roof.mainNoDelete': 'El tejado principal pertenece a la planta «Tejado»: solo se va con la planta (Gestionar planta → Eliminar planta). Supr borra los demás tejados y marquesinas.',
   'room.loftCeiling': '🧱 Una habitación en la planta del tejado es también el techo de la planta de abajo (p. ej. un desván sobre el ático): se corta donde toca los faldones. Lo que no dibujes queda abierto hasta el tejado; una trampilla: «Hueco en el suelo».',
   'set.symbols': 'Símbolos', 'set.symbols.emoji': 'Emojis', 'set.symbols.icons': 'Iconos',
+  'kc.space': 'Espacio', 'kc.pan': 'Mantener y arrastrar: desplazar la vista (2D y 3D)',
 };

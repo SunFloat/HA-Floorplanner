@@ -574,7 +574,7 @@ export default {
   'hint.erase': 'Clicca un oggetto per eliminarlo.',
   'hint.live': 'Tocca un dispositivo per controllarlo. Trascina per ruotare la vista.',
   'keys.rotate': 'Trascina con tasto sinistro: ruota',
-  'keys.pan': 'Trascina con tasto destro: sposta',
+  'keys.pan': 'Tasto destro o Spazio + trascina: sposta',
   'keys.zoom': 'Rotella del mouse: zoom',
   'keys.qe': 'Q/E: ruota selezione',
   'keys.del': 'Del: elimina selezione',
@@ -2725,4 +2725,5 @@ export default {
   'roof.mainNoDelete': 'Il tetto principale appartiene al piano «Tetto»: sparisce solo con il piano (Gestisci piano → Elimina piano). Canc elimina gli altri tetti e le pensiline.',
   'room.loftCeiling': '🧱 Una stanza al piano del tetto è anche il soffitto del piano sotto (ad es. un solaio sopra la mansarda): viene tagliata dove incontra le falde. Ciò che non disegni resta aperto fino al tetto; una botola: «Apertura nel pavimento».',
   'set.symbols': 'Simboli', 'set.symbols.emoji': 'Emoji', 'set.symbols.icons': 'Icone',
+  'kc.space': 'Spazio', 'kc.pan': 'Tieni premuto e trascina: sposta la vista (2D e 3D)',
 };

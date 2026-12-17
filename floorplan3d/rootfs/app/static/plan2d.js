@@ -965,7 +965,7 @@ export function createPlan(ctx) {
       return;
     }
     const x = wx(px), z = wz(py);
-    if (e.button === 1 || e.button === 2) { drag = { type: 'pan', px, py, tx, ty }; return; }
+    if (e.button === 1 || e.button === 2 || (e.button === 0 && ctx.panning())) { drag = { type: 'pan', px, py, tx, ty }; return; }
     if (e.button !== 0) return;
     const live = isLive();
     const tool = ctx.getTool();
@@ -1429,7 +1429,7 @@ export function createPlan(ctx) {
   function cancel() { drawPts = []; cursor = null; guideHit = null; opPreview = null; ctx.measure?.clear(); ctx.setStatus(''); render(); }
 
   root.addEventListener('dblclick', (e) => {
-    if (isLive()) return;
+    if (isLive() || ctx.panning()) return;
     const tool = ctx.getTool();
     if (tool === 'wall') cancel();
     else if (tool === 'room' || tool === 'block' || tool === 'plot' || tool === 'hole') finishRoom();

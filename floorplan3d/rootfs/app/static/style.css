@@ -415,6 +415,9 @@ body.viewlock #view2d, body.viewlock #view3d, body.viewlock #viewSplit { display
 #bgBody .stopTools button.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
 [data-theme="holo"] #bgPanel { border-radius: 14px; }
 #plan2d.bgmode { cursor: crosshair; }
+/* Space held: the hand (spacepan.js); !important because app.js sets the cursor of the 3D view on the element */
+body.spacePan #plan2d, body.spacePan #view { cursor: grab !important; }
+body.spaceDrag #plan2d, body.spaceDrag #view { cursor: grabbing !important; }
 body.readonly #bgPanel { display: none; }
 
 /* block / stair palettes */

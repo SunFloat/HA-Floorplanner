@@ -4,7 +4,7 @@
 import { TOOL_KEYS } from './edititems.js';
 
 /** the card: [{ group (text key), rows: [{ keys: [[key, ...] (pressed together), ...] (alternatives), what (text key) }] }].
- *  A key is a letter or one of ctrl, shift, alt, del, back, enter, esc, arrows, up, down, ? (named by keyName) */
+ *  A key is a letter or one of ctrl, shift, alt, space, del, back, enter, esc, arrows, up, down, ? (named by keyName) */
 export function shortcutRows() {
   return [
     { group: 'kc.g.tools', rows: Object.entries(TOOL_KEYS).map(([k, tool]) => ({ keys: [[k.toUpperCase()]], what: `tool.${tool}` })) },
@@ -24,6 +24,7 @@ export function shortcutRows() {
       { keys: [['shift', 'arrows']], what: 'kc.nudge10' },
       { keys: [['alt', 'arrows']], what: 'kc.nudge1' },
       { keys: [['up'], ['down']], what: 'kc.floor' },
+      { keys: [['space']], what: 'kc.pan' },
       { keys: [['?']], what: 'kc.help' },
     ] },
   ];
@@ -31,7 +32,7 @@ export function shortcutRows() {
 
 /** how a key is written on the card: Ctrl / Strg (⌘ on a Mac), Shift, arrows ... (t: the texts) */
 export function keyName(k, t, mac = false) {
-  const named = { ctrl: mac ? '⌘' : t('kc.ctrl'), shift: t('kc.shift'), alt: mac ? '⌥' : 'Alt', del: t('kc.del'), back: '⌫', enter: 'Enter', esc: 'Esc',
+  const named = { ctrl: mac ? '⌘' : t('kc.ctrl'), shift: t('kc.shift'), alt: mac ? '⌥' : 'Alt', space: t('kc.space'), del: t('kc.del'), back: '⌫', enter: 'Enter', esc: 'Esc',
     arrows: '← ↑ → ↓', up: '↑', down: '↓' };
   return named[k] ?? k;
 }
