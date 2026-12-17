@@ -2,7 +2,7 @@
 
 <!-- Wird von tools/tokens.py erzeugt (Workflow „Token count“ nach jedem Merge). Nicht von Hand ändern. -->
 
-Stand: 2026-12-12 · 171 Sitzungen
+Stand: 2026-12-17 · 171 Sitzungen
 
 **Insgesamt: 11,78 Mrd. Tokens** (davon 2,00 Mrd. geschätzt)
 
